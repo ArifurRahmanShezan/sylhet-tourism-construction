@@ -1,6 +1,6 @@
-# Tourism, new construction and hazard exposure in the Sylhet tourism belt, Bangladesh
+# Tourism, new construction and flood exposure around rural attractions
 
-Code and validation data for the article *"Co-location rather than causation: tourism, new construction and hazard exposure in the Sylhet tourism belt, Bangladesh"*.
+Code and validation data for the article "Tourism follows settlement: new construction and flood exposure around rural attractions in the Global South".
 
 ## Contents
 
